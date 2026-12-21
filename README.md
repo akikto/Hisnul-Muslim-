@@ -10,3 +10,7 @@ Developed by TISTON Technologies — intor.kol@gmail.com
 - `icons/` — app icons (any + maskable)
 - `brand-config.js` — company name and contact email
 - `assets/brand/` — TISTON logos
+
+Recitation audio: Muhammad Jumu'ah, via OpenDua (opendua.org), Human Development Fund, CC BY 4.0.
+
+Store listing images are in `store-assets/`. After changing app files, bump `CACHE_NAME` in `sw.js`.
